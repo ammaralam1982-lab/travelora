@@ -1,0 +1,6 @@
+{
+  "name": "Travelora",
+  "description": "Premium Travel & Tours Platform - Discover, compare, plan and book luxury travel experiences with AI assistance.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
